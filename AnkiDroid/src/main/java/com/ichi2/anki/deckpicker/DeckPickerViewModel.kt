@@ -319,8 +319,9 @@ class DeckPickerViewModel :
                 flowOfCollectionHasNoCards.value = collectionHasNoCards
 
                 // TODO: This is in the wrong place
-                // Backend returns studiedToday() with newlines for HTML formatting,so we replace them with spaces.
-                flowOfStudiedTodayStats.value = withCol { sched.studiedToday().replace("\n", " ") }
+                // Backend returns studiedToday() with newlines for HTML formatting.
+                // We now preserve newlines since the UI supports multi-line text.
+                flowOfStudiedTodayStats.value = withCol { sched.studiedToday() }
 
                 /**
                  * Checks the current scheduler version and prompts the upgrade dialog if using the legacy version.

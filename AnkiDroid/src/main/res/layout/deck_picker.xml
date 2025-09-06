@@ -53,7 +53,10 @@
                         android:layout_height="wrap_content"
                         android:layout_alignParentBottom="true"
                         android:layout_marginBottom="4dp"
-                        android:gravity="center"/>
+                        android:gravity="center"
+                        android:maxLines="3"
+                        android:ellipsize="end"
+                        android:lineSpacingExtra="2dp"/>
 
                 </RelativeLayout>
 
